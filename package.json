@@ -1,0 +1,10 @@
+{
+  "name": "shiv-kund-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile-first, bilingual (EN/HI) booking and usability-test app for Shiv Kund, Sohna",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000"
+  }
+}
