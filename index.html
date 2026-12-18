@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ShivDhara · Shiv Kund visit planner (prototype)</title>
+<meta name="description" content="Clickable low-fidelity prototype of ShivDhara, a visit planner for the Shiv Kund hot spring in Sohna. AI output is simulated.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="stage">
+    <aside class="about" aria-label="About this prototype">
+      <h1>ShivDhara</h1>
+      <p>A visit planner for the Shiv Kund hot spring in Sohna. Pick a calm time, book a bath slot and a locker, and recover when the day gets busy.</p>
+      <ul>
+        <li><b>Flow 1</b> Plan with the AI and book</li>
+        <li><b>Flow 2</b> My visit → simulate a busy day</li>
+        <li><b>Flow 3</b> Quiet hours → book without AI</li>
+      </ul>
+      <p class="note">Prototype only. The AI is simulated with simple rules, payments are test-only and nothing is stored outside this browser.</p>
+      <button class="link" type="button" data-action="reset">Reset prototype</button>
+    </aside>
+
+    <div class="device">
+      <div class="phone">
+        <div class="status" aria-hidden="true"><span id="clock">9:41</span><i class="island"></i><span>●●●</span></div>
+        <header class="top" id="top"></header>
+        <div class="screen" id="screen" tabindex="-1"></div>
+        <nav class="tabs" aria-label="Main">
+          <button type="button" data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
+          <button type="button" data-go="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.6L20 9l-4.5 3.8L17 19l-5-3.2L7 19l1.5-6.2L4 9l5.8-.4z"/></svg>Plan</button>
+          <button type="button" data-go="visit"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>My visit</button>
+          <button type="button" data-go="report"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Report</button>
+        </nav>
+      </div>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
